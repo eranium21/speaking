@@ -18,7 +18,10 @@ I am Managing Partner at [Frontira](https://frontira.com), a custom software stu
 | Date | Event | Topic |
 |------|-------|-------|
 | 16 Jan 2027 | [TEDxWHU 2027](https://www.tedxwhu.com/), Vallendar | Agentic Business Engineering through the Lobster Lager story (talk title to be confirmed) |
+| 24 Feb 2027 | INTERSPAR Jahrestagung 2027 | Presenter (topic to be confirmed) |
+| 25 Feb 2027 | 5P Consulting / Schönbrunn HR round, Vienna | Guest input (title to be confirmed) |
 | 6 Mar 2027 | KIM 2027, Salzburg | Vom Prompt zur Produktion: Was Lobster Lager über Agentic AI und die Zukunft der Arbeit zeigt (invited solo keynote; joint father-and-son format proposed) |
+| 29 Apr 2027 | [Agile Austria Conference 2027](https://agile-austria.org/programm-aac-29-04-2027/), Graz | Von User Stories zu Evals: Wie Agilität Agentic AI produktionsreif macht (talk, 15:45–16:30) |
 
 ## Past
 
